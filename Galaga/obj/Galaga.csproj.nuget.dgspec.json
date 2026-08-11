@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/sxlimxn/Desktop/Galaga-Game/Galaga/Galaga.csproj": {}
+  },
+  "projects": {
+    "/Users/sxlimxn/Desktop/Galaga-Game/DIKUArcade/DIKUArcade/DIKUArcade.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/sxlimxn/Desktop/Galaga-Game/DIKUArcade/DIKUArcade/DIKUArcade.csproj",
+        "projectName": "DIKUArcade",
+        "projectPath": "/Users/sxlimxn/Desktop/Galaga-Game/DIKUArcade/DIKUArcade/DIKUArcade.csproj",
+        "packagesPath": "/Users/sxlimxn/.nuget/packages/",
+        "outputPath": "/Users/sxlimxn/Desktop/Galaga-Game/DIKUArcade/DIKUArcade/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/sxlimxn/Desktop/Galaga-Game/DIKUArcade/NuGet.Config",
+          "/Users/sxlimxn/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "/Users/sxlimxn/Desktop/Galaga-Game/DIKUArcade/local-nuget": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "DIKU.Canvas": {
+              "target": "Package",
+              "version": "[2.1.0-alpha2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.304/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/sxlimxn/Desktop/Galaga-Game/Galaga/Galaga.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/sxlimxn/Desktop/Galaga-Game/Galaga/Galaga.csproj",
+        "projectName": "Galaga",
+        "projectPath": "/Users/sxlimxn/Desktop/Galaga-Game/Galaga/Galaga.csproj",
+        "packagesPath": "/Users/sxlimxn/.nuget/packages/",
+        "outputPath": "/Users/sxlimxn/Desktop/Galaga-Game/Galaga/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/sxlimxn/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {
+              "/Users/sxlimxn/Desktop/Galaga-Game/DIKUArcade/DIKUArcade/DIKUArcade.csproj": {
+                "projectPath": "/Users/sxlimxn/Desktop/Galaga-Game/DIKUArcade/DIKUArcade/DIKUArcade.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.304/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

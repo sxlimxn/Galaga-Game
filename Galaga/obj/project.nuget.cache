@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "fg2XHtd3KGE=",
+  "success": true,
+  "projectFilePath": "/Users/sxlimxn/Desktop/Galaga-Game/Galaga/Galaga.csproj",
+  "expectedPackageFiles": [
+    "/Users/sxlimxn/.nuget/packages/diku.canvas/2.1.0-alpha2/diku.canvas.2.1.0-alpha2.nupkg.sha512",
+    "/Users/sxlimxn/.nuget/packages/fsharp.core/6.0.1/fsharp.core.6.0.1.nupkg.sha512",
+    "/Users/sxlimxn/.nuget/packages/sixlabors.fonts/2.0.4/sixlabors.fonts.2.0.4.nupkg.sha512",
+    "/Users/sxlimxn/.nuget/packages/sixlabors.imagesharp/3.1.5/sixlabors.imagesharp.3.1.5.nupkg.sha512",
+    "/Users/sxlimxn/.nuget/packages/sixlabors.imagesharp.drawing/2.1.4/sixlabors.imagesharp.drawing.2.1.4.nupkg.sha512"
+  ],
+  "logs": []
+}
